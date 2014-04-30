@@ -96,6 +96,14 @@ chmod +x install-chef.sh
 ./install-chef.sh
 ```
 
+If for some reason you get the following answer, execute `install-chef.sh` again:
+
+```bash
+Building native extensions.  This could take a while...
+ERROR:  Error installing chef:
+	ohai requires mime-types (~> 1.16, runtime)
+```
+
 
 
 ### Clone chef cookbooks
@@ -134,7 +142,7 @@ First, copy and paste the following JSON into `~/mconf-sa.json`:
 
 Set on `bbb.ip` the domain name you want to run Mconf-Live. If you don't want to use the demo page to access demo rooms, set `bbb.demo.enabled` to `false`.
 
-Then execute:
+Then execute twice (it needs two runs to converge):
 
 ```bash
 sudo chef-solo -c ~/chef-recipes/config/solo.rb -j ~/mconf-sa.json
