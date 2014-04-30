@@ -150,4 +150,4 @@ sudo chef-solo -c ~/chef-recipes/config/solo.rb -j ~/mconf-sa.json
 
 If something fails, take a look at the output, you will have a better idea about what happened and what you have to do. If it was a timeout retrieving a file, for instance, you can always run the above command again.
 
-Any feedback about this "cookbook"? Create an [issue](https://github.com/mconf/chef-recipes/issues).
+Any feedback about this "cookbook"? [Create an issue.](https://github.com/mconf/chef-recipes/issues)
