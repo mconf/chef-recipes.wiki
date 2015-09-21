@@ -1,3 +1,7 @@
+# This repository is DEPRECATED, see https://github.com/mconf-cookbooks/mconf-live-solo
+
+--------------------------
+
 This wiki will guide you to install Mconf-Live as a standalone server. It will behave as a BigBlueButton server (same requirements, same API), but will have all the features made available by the Mconf development team.
 
 Please check [here](http://code.google.com/p/bigbluebutton/wiki/InstallationUbuntu#Before_You_Install) if your server meets all the requirements. If your server does not meet any of the requirements, do not continue.
